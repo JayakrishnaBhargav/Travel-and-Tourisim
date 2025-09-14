@@ -1,0 +1,54 @@
+/* Body and background */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #333;
+}
+
+/* Glass container */
+.glass-container {
+  max-width: 800px;
+  margin: 80px auto;
+  background: rgba(255, 255, 255, 0.75); /* Semi-transparent */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); /* Safari support */
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Headings */
+.glass-container h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #0095f6;
+}
+
+/* Paragraphs */
+.glass-container p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .glass-container {
+    margin: 40px 20px;
+    padding: 30px 20px;
+  }
+
+  .glass-container h1 {
+    font-size: 28px;
+  }
+
+  .glass-container p {
+    font-size: 15px;
+  }
+}

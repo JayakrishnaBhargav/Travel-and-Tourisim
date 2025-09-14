@@ -1,0 +1,204 @@
+/* Body and light travel background */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border-radius: 12px;
+  margin: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.logout-btn {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.logout-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Profile Section */
+.profile-section {
+  max-width: 900px;
+  margin: 30px auto;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.profile-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-form {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.profile-left {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-left input,
+.profile-left button {
+  margin-bottom: 12px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.profile-left button {
+  background-color: #0095f6;
+  color: white;
+}
+
+.profile-left button:hover {
+  background-color: #0073e6;
+}
+
+.profile-right {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-right img {
+  max-width: 150px;
+  max-height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0095f6;
+}
+
+/* Trip Section */
+.trip-section {
+  max-width: 900px;
+  margin: 30px auto;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.trip-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.trip-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.trip-form label {
+  font-weight: bold;
+}
+
+.trip-form input,
+.trip-form select,
+.trip-form textarea,
+.trip-form button {
+  padding:  12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 80%;
+}
+
+.trip-form button {
+  background-color: #0095f6;
+  color: white;
+}
+
+.trip-form button:hover {
+  background-color: #0073e6;
+}
+
+.cancel-btn {
+  background-color: #f44336;
+}
+
+.cancel-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Trip Table */
+#tripTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+#tripTable th,
+#tripTable td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+#tripTable th {
+  background-color: #0095f6;
+  color: white;
+}
+
+#tripTable tbody tr:hover {
+  background-color: rgba(0,149,246,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-form, .trip-form {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-right {
+    margin-top: 20px;
+  }
+}

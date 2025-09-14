@@ -1,0 +1,208 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Two-column layout */
+.wrapper {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* Left side with images */
+.left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-slider {
+  position: relative;
+  width: 350px;
+  height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(255,255,255,0.1);
+}
+
+.image-slider img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: slideShow 16s infinite;
+  border-radius: 20px;
+}
+
+/* Show each image one by one */
+.image-slider img:nth-child(1) { animation-delay: 0s; }
+.image-slider img:nth-child(2) { animation-delay: 4s; }
+.image-slider img:nth-child(3) { animation-delay: 8s; }
+.image-slider img:nth-child(4) { animation-delay: 12s; }
+
+@keyframes slideShow {
+  0% { opacity: 0; }
+  5% { opacity: 1; }
+  25% { opacity: 1; }
+  30% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* Right side with login form */
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #111;
+  border: 1px solid #262626;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.container h1 {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.container input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #262626;
+  border-radius: 5px;
+  background: #000;
+  color: #fff;
+}
+
+.container input::placeholder {
+  color: #aaa;
+}
+
+/* Button */
+.container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 5px;
+  background: #3897f0;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.container button:hover {
+  background: #3178c6;
+}
+
+/* Error msg */
+.error-msg {
+  margin-top: 10px;
+  color: #f44336;
+  font-size: 14px;
+}
+
+/* Sign up text */
+.text-center {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.text-center a {
+  color: #3897f0;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  color: #888;
+  font-size: 13px;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  color: #555;
+  font-size: 12px;
+}
+/* Make page use column layout so footer stays at bottom */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Wrapper takes all free space (so footer goes down) */
+.wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Footer styling */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 13px;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  color: #555;
+  font-size: 12px;
+}

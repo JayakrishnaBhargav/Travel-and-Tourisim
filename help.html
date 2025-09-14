@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help & Support - Krishna</title>
+  <link rel="stylesheet" href="css/stylee.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f9fafc;
+      color: #333;
+    }
+
+    .help-header {
+      background: linear-gradient(to right, #232526, #414345);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .help-header h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .help-header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .faq-section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .faq-item {
+      background: #fff;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      padding: 18px 20px;
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: 600;
+      background: #f4f7fb;
+      border-bottom: 1px solid #eee;
+      position: relative;
+    }
+
+    .faq-question::after {
+      content: "+";
+      position: absolute;
+      right: 20px;
+      font-size: 22px;
+      transition: 0.3s;
+    }
+
+    .faq-item.active .faq-question::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      padding: 0 20px;
+      font-size: 16px;
+      line-height: 1.6;
+      background: #fff;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+      padding: 15px 20px;
+    }
+
+    .support-links {
+      text-align: center;
+      margin: 60px 20px;
+    }
+
+    .support-links h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .support-links a {
+      display: inline-block;
+      margin: 10px 15px;
+      padding: 12px 25px;
+      border-radius: 8px;
+      background: #2c5364;
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .support-links a:hover {
+      background: #1f3947;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="help-header">
+    <h1>Help & Support</h1>
+    <p>Find answers to common questions or reach out to our support team.</p>
+  </section>
+
+  <!-- FAQ Section -->
+  <div class="faq-section">
+    <div class="faq-item">
+      <div class="faq-question">How do I create an account?</div>
+      <div class="faq-answer">
+        Simply go to the Sign Up page, enter your details, and confirm your email. 
+        You’ll be ready to use Krishna in minutes.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">I forgot my password. What should I do?</div>
+      <div class="faq-answer">
+        Click on "Forgot Password" at the login page, enter your email, and 
+        follow the instructions to reset your password.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is my data secure?</div>
+      <div class="faq-answer">
+        Yes. We use encryption and industry-standard security measures to 
+        keep your data and transactions safe.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">How can I contact support?</div>
+      <div class="faq-answer">
+        You can visit our Contact Us page to submit a form, email us directly, 
+        or call our support hotline for assistance.
+      </div>
+    </div>
+  </div>
+
+  <!-- Support Links -->
+  <div class="support-links">
+    <h2>Need More Help?</h2>
+    <a href="contact.html">Contact Us</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms & Conditions</a>
+  </div>
+
+  <!-- FAQ Script -->
+  <script>
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      item.querySelector('.faq-question').addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+
+</body>
+</html>

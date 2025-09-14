@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Krishna</title>
+  <link rel="stylesheet" href="css/stylee.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f9fafc;
+      color: #333;
+    }
+
+    .contact-header {
+      background: linear-gradient(to right, #283e51, #485563);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .contact-header h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .contact-header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .contact-container {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-form {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+    .contact-form h2 {
+      margin-bottom: 20px;
+      font-size: 26px;
+      color: #222;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #2c5364;
+      box-shadow: 0 0 6px rgba(44,83,100,0.3);
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 14px;
+      background: #2c5364;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #1f3947;
+    }
+
+    .contact-info {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+    .contact-info h2 {
+      margin-bottom: 20px;
+      font-size: 26px;
+      color: #222;
+    }
+
+    .info-item {
+      margin-bottom: 20px;
+    }
+
+    .info-item h3 {
+      margin-bottom: 8px;
+      font-size: 18px;
+      color: #2c5364;
+    }
+
+    .info-item p {
+      margin: 0;
+      font-size: 15px;
+      color: #555;
+    }
+
+    .map {
+      margin-top: 40px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+    @media(max-width: 900px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="contact-header">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Reach out with any questions, feedback, or support needs.</p>
+  </section>
+
+  <!-- Contact Content -->
+  <div class="contact-container">
+    <!-- Contact Form -->
+    <div class="contact-form">
+      <h2>Send Us a Message</h2>
+      <form action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Contact Information -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <div class="info-item">
+        <h3>📍 Address</h3>
+        <p>Krishna HQ, Hyderabad, India</p>
+      </div>
+      <div class="info-item">
+        <h3>📞 Phone</h3>
+        <p>+91 8125674052</p>
+      </div>
+      <div class="info-item">
+        <h3>📧 Email</h3>
+        <p>jayakrishna.pula@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Google Map -->
+  <div class="map" style="max-width:1100px; margin:40px auto; padding:0 20px;">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.53536964433!2d78.48667177468916!3d17.38504478346854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9758f6fdfb8f%3A0xd59b6f50d6b5e1e4!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1694687412345!5m2!1sen!2sin" 
+      width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+
+</body>
+</html>

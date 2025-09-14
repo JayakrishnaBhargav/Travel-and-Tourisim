@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - Trip Manager</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Welcome to Your Dashboard</h1>
+    <button id="logoutBtn" class="btn logout-btn">Logout</button>
+  </header>
+
+  <section class="profile-section">
+    <h2>Your Profile</h2>
+    <form id="profileForm" class="profile-form">
+      <div class="profile-left">
+        <input type="text" id="userName" name="userName" required placeholder="Enter Your Name" />
+        <input type="text" id="userPhone" name="userPhone" required placeholder="Enter Your Phone Number"/>
+        <input type="text" id="userAdhar" name="userAdhar" required placeholder="Enter your Adhar Number" />
+        <input type="file" id="userPhoto" name="userPhoto" accept="image/*" />
+
+        <button type="submit" class="btn">Save Profile</button>
+      </div>
+
+      <div class="profile-right">
+        <img id="profilePhotoPreview" alt="Profile Photo Preview" width="150" />
+      </div>
+    </form>
+  </section>
+
+  <section class="trip-section">
+    <h2>Your Trips</h2>
+    <form id="tripForm" class="trip-form">
+      <label for="fromPlace">From:</label>
+      <input type="text" id="fromPlace" required />
+      
+
+      <label for="toPlace"> To:</label>
+      <input type="text" id="toPlace" required />
+
+      <label for="travelMode">Travel Mode:</label>
+      <select id="travelMode" required>
+        <option value="" disabled selected>Select Mode</option>
+        <option value="Car">Car</option>
+        <option value="Bus">Bus</option>
+        <option value="Train">Train</option>
+        <option value="Flight">Flight</option>
+        <option value="Bike">Bike</option>
+        <option value="Boat">Boat</option>
+      </select>
+
+      <label for="tripDetails">Trip Details:</label>
+      <textarea id="tripDetails" rows="3"></textarea>
+
+      <label for="tripPhoto">Upload Trip Photos:</label>
+      <input type="file" id="tripPhoto" accept="image/*" multiple />
+
+      <button type="submit" id="addTripBtn" class="btn">Add Trip</button>
+      <button type="button" id="cancelEditBtn" class="btn cancel-btn">Cancel Edit</button>
+    </form>
+
+    <table id="tripTable">
+      <thead>
+        <tr>
+          <th>From</th>
+          <th>To</th>
+          <th>Mode</th>
+          <th>Details</th>
+          <th>Photos</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <script src="js/dashboard.js"></script>
+
+  <script>
+    // Profile photo preview
+    document.getElementById("userPhoto").addEventListener("change", function (event) {
+      const file = event.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          document.getElementById("profilePhotoPreview").src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+  </script>
+</body>
+</html>
